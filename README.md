@@ -3,7 +3,6 @@
 
 A Flutter accessibility assistant that uses the phone camera and voice to help users understand their surroundings.
 
-> **Safety notice:** Distance estimates from a single camera are approximate and uncalibrated, and object detection only recognises the classes its model supports. Vision Assist is not a reliable navigation or collision-avoidance tool and does not replace a cane or other mobility aid.
 
 ## Features
 
