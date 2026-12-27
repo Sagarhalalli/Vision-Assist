@@ -1,6 +1,5 @@
 # Vision Assist
 
-![Vision Assist banner](docs/banner.svg)
 
 A Flutter accessibility assistant that uses the phone camera and voice to help users understand their surroundings.
 
